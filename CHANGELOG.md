@@ -2,6 +2,10 @@
 
 All notable changes to `filament-currency` will be documented in this file.
 
+## 3.0.3 - 2026-12-05
+
+**Full Changelog**: https://github.com/ariaieboy/filament-currency/compare/3.0.2...3.0.3
+
 ## 3.0.2 - 2026-10-23
 
 ### What's Changed
